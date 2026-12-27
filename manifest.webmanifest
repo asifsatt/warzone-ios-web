@@ -1,0 +1,9 @@
+{
+  "name": "Warzone",
+  "short_name": "Warzone",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#1c1a14",
+  "theme_color": "#1c1a14",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
