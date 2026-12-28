@@ -8,10 +8,10 @@ Plays the Amiga game War Zone (Core Design, 1991) in Safari, in new HD graphics 
 
 ## Play
 
-- A thumb anywhere on the left half moves the soldier; shots go the way they face.
-- Fire is on the right: hold it to keep shooting. Bomb throws one if you have any.
-- Pause has the graphics, sound, auto-fire, starting level, infinite lives (on to begin with) and invincible settings.
-- Controllers and keyboards work too: arrows, Z to fire, Space for a bomb, Escape to pause.
+- Two sticks. The left thumb runs, anywhere on the left half. The right thumb aims and fires, eight ways, whichever way you run; tapped or held still, it shoots straight ahead.
+- Bomb throws one if you have any.
+- Pause has the graphics, sound, starting level, infinite lives (on to begin with) and invincible settings.
+- Controllers: left stick, right stick, B or X for a bomb. Keyboards: WASD or arrows run, I J K L aim and fire, Z fires ahead, Space for a bomb, Escape to pause.
 - Share > Add to Home Screen makes it a full-screen app that also works offline.
 
 ## Source
