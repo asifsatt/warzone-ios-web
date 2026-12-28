@@ -2,6 +2,8 @@
 
 Plays the Amiga game War Zone (Core Design, 1991) in Safari, in new HD graphics with smooth motion, or as it was.
 
+## [▶ Launch War Zone](https://asifsatt.github.io/warzone-ios-web/)
+
 **The game is not included.** Open the page and choose your own WHDLoad install (`WarZone_v2.0_CoreDesign_0598.lha`). It is read on your device, never uploaded, and kept in your browser for the next visit.
 
 ## Play
